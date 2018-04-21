@@ -15,7 +15,7 @@
   - DMT6004LPS
 - 2 or 3 fan FETs
 - endstops
-- ice40 FPGA
+- ice40 FPGA: ICE40HX1K-TQ144
 - power supply
 
 ## Later
